@@ -1,0 +1,25 @@
+# Python runtime and local environments
+__pycache__/
+.venv/
+venv/
+*.py[cod]
+.DS_Store
+
+# Raw datasets should remain outside the repository
+/data/
+/raw/
+/raw_data/
+/telemetry/
+/silent_fleet_data/
+
+# Large intermediate datasets
+*.parquet
+
+# Keep requested source, reports, and presentation assets trackable
+!src/
+!app/
+!outputs/*.csv
+!outputs/charts/*.png
+!README.md
+
+*.parquet

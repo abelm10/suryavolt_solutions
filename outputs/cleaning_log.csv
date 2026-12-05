@@ -1,0 +1,11 @@
+check,values_affected,rows_affected,action
+battery_soc_pct_out_of_range_nulled,86,86,nulled
+battery_soh_pct_out_of_range_nulled,0,0,nulled
+battery_temp_c_out_of_range_nulled,113,113,nulled
+duplicate_device_timestamp_rows_dropped,7394,7394,dropped
+grid_voltage_v_out_of_range_nulled,0,0,nulled
+invalid_timestamp_rows_dropped,0,0,dropped
+legacy_err_values_mapped_to_unknown,235,235,mapped to E99_UNKNOWN
+negative_load_power_w_nulled,0,0,nulled
+negative_pv_power_w_nulled,0,0,nulled
+placeholder_timestamp_rows_dropped,240,240,dropped

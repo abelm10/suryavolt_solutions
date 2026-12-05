@@ -1,0 +1,7 @@
+device_id,system_type,anomaly_type,evidence_rows,eligible_daytime_rows,max_pv_w,details
+SV-0016,solar_hybrid,missing_priority_metadata,0,43592,,output_priority or charger_priority is blank in devices.csv
+SV-0021,solar_hybrid,missing_priority_metadata,0,42941,,output_priority or charger_priority is blank in devices.csv
+SV-0023,solar_hybrid,missing_priority_metadata,0,43257,,output_priority or charger_priority is blank in devices.csv
+SV-0028,solar_hybrid,missing_priority_metadata,0,42776,,output_priority or charger_priority is blank in devices.csv
+SV-0032,solar_hybrid,missing_priority_metadata,0,43295,,output_priority or charger_priority is blank in devices.csv
+SV-0035,solar_hybrid,output_priority_contradicts_daytime,41907,43469,,Configured output_priority=utility_first; repeated daytime telemetry showed the opposite source behavior
