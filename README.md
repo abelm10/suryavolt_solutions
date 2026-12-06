@@ -24,3 +24,10 @@ The cleaning step writes `outputs\clean_fleet.parquet` and fleet CSV reports. Di
 - **Solar yield planning:** 120 kWh per kWp per month, used as an estimate derived from Suryavolt Bengaluru fleet telemetry; actual production depends on site and system conditions.
 
 These are planning inputs for estimates, not a substitute for current tariff orders, scheme terms, or a site assessment.
+
+
+
+
+<img width="1917" height="876" alt="image" src="https://github.com/user-attachments/assets/f474baf7-5d96-4416-ad10-d83c16717c19" />
+<img width="1475" height="865" alt="image" src="https://github.com/user-attachments/assets/1b36bf11-0e27-4a66-a6a0-48e98af759b4" />
+
